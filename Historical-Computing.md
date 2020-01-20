@@ -7,3 +7,5 @@ Links and seminal documents
 [1968 Mother of All Demos](https://youtu.be/M5PgQS3ZBWA)
 
 [moores-law-electronics](https://github.com/Charlesjwilliams2/Notes/blob/master/resources/moores-law-electronics.pdf)
+
+[Avid Cinema - The Beginning of the Internet Video Revolution](https://youtu.be/c6HwrM8llsQ)
