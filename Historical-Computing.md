@@ -1,4 +1,4 @@
-Links and seminal documents
+## Links and seminal documents
 
 [Bush - As We May Think (Life Magazine 9-10-1945)](https://github.com/Charlesjwilliams2/Notes/blob/master/resources/Bush%20-%20As%20We%20May%20Think%20(Life%20Magazine%209-10-1945).pdf)
 
