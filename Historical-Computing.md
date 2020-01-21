@@ -7,11 +7,9 @@
 [1968 Mother of All Demos](https://youtu.be/M5PgQS3ZBWA)
 
 [moores-law-electronics](https://github.com/Charlesjwilliams2/Notes/blob/master/resources/moores-law-electronics.pdf)
-
+[Apple's Future Computer: Knowledge Navigator Full](https://youtu.be/9bjve67p33E)
 [Knowledge Navigator HD](https://youtu.be/mE2Z30pyw8c)
-
 [Grey Flannel Navigator](https://youtu.be/CJZxVvB8Fxs)
-
 [Knowledge Navigator Implications](https://youtu.be/wh8vKM16mj8)
 
 [Avid Cinema - The Beginning of the Internet Video Revolution](https://youtu.be/c6HwrM8llsQ)
