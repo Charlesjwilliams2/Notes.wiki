@@ -23,3 +23,9 @@
 ***
 
 [Avid Cinema - The Beginning of the Internet Video Revolution](https://youtu.be/c6HwrM8llsQ)
+
+***
+
+[CAR Hoare Communicating Sequential Processes paper](https://github.com/Charlesjwilliams2/Notes/blob/master/resources/Hoare78.pdf)
+
+[CAR Hoare Communicating Sequential Processes Book](https://github.com/Charlesjwilliams2/Notes/blob/master/resources/.pdf)
